@@ -64,3 +64,5 @@ Removing: /usr/local/Cellar/node/12.9.1... (4,629 files, 53.4MB)
 All of a sudden when I run `tmux` it fails immediately, and `Ctrl-b c` no longer creates a new window.
 
 I don't know if my tmux config file has to be updated.
+
+**Resolution**: this seems to have been either because I had tmux 2.9 still running when I started trying to use tmux 3, or because I replaced my `.tmux.conf` file with the suggested example. I stopped all my tmux 2.9 sessions, and make sure tmux wasn't running, and put my old `.tmux.conf` file back in place, and tmux is working as normal now.
