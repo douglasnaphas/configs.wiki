@@ -25,7 +25,7 @@ For compilers to find openjdk@11 you may need to set:
 and then the command from [these instructions](https://medium.com/@brunofrascino/working-with-multiple-java-versions-in-macos-9a9c4f15615a) can't find it:
 
 ```
-/usr/libexec/java_home -V
+$ /usr/libexec/java_home -V
 Matching Java Virtual Machines (1):
     14, x86_64: "Java SE 14"    /Library/Java/JavaVirtualMachines/jdk-14.jdk/Contents/Home
 
