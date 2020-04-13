@@ -31,3 +31,5 @@ Matching Java Virtual Machines (1):
 
 /Library/Java/JavaVirtualMachines/jdk-14.jdk/Contents/Home
 ```
+
+**Update**: I wound up doing `ls /usr/local/opt/openjdk\@11/bin | while read s ; do ln -sfn /usr/local/opt/openjdk\@11/bin/${s} /usr/local/bin/${s} ; done`. I'm basically opting to switch out my local Java version by symlinking from `/usr/local/bin`, instead of changing the PATH. I want the PATH to be consistent on all hosts using the config files from this repo.
