@@ -21,10 +21,12 @@ On a new Mac, I generally want to do the following.
 
 ## Configure iTerm2 to show useful info at the top
 https://iterm2.com/documentation-status-bar.html
+
 > Go to Preferences > Profiles > Session. Turn on Status bar enabled. Then click Configure Status Bar to begin setting up your status bar configuration.
 
 ## Load an iTerm2 color scheme
 https://iterm2colorschemes.com/
+
 I currently prefer [primary](https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/primary.itermcolors).
 
 ## Set up a GitHub SSH key
