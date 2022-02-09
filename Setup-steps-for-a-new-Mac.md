@@ -29,4 +29,48 @@ https://iterm2colorschemes.com/
 
 I currently prefer [primary](https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/primary.itermcolors).
 
-## Set up a GitHub SSH key
+## Set up GitHub SSH keys
+### Generate keys
+For each GitHub account I want to set up for SSH access, create an SSH key like `ssh-keygen -t rsa -C "github douglasnaphas mbx 20xx-xx"`. Put each key pair in files named to indicate the identity they represent, like `/Users/dougnaphas/.ssh/id_rsa_github_douglasnaphas` and `/Users/dougnaphas/.ssh/id_rsa_github_douglasnaphas.pub`.
+
+### ~/.ssh/config
+Put something like the following in `~/.ssh/config`.
+
+```
+# Based on:
+# https://gist.github.com/oanhnn/80a89405ab9023894df7
+# Default github account: douglasnaphas
+Host github.com
+	AddKeysToAgent yes
+	HostName github.com
+	IdentityFile ~/.ssh/id_rsa_github_douglasnaphas
+	IdentitiesOnly yes
+
+# My Company github account: dnaphas-my-company
+Host github-my-company
+	AddKeysToAgent yes
+	HostName github.com
+	IdentityFile ~/.ssh/id_rsa_github_dnaphas-my-company
+	IdentitiesOnly yes
+
+```
+
+### ~/.gitconfig
+Put something like the following in ~/.gitconfig
+
+```
+[core]
+	editor = vim
+	excludesFile = /Users/dougnaphas/.gitignore
+[user]
+	name = Douglas Naphas
+[pull]
+	rebase = false
+```
+
+If using multiple Git identities, then on each clone I'll have to run `git config user.email douglasnaphas@gmail.com` or `git config user.email dnaphas@my-company.com`.
+
+### Add keys to GitHub
+Add the public keys in Settings in GitHub.
+
+[Confirm each works](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection) with `ssh -T git@github.com`, `ssh -T git@github-my-company`, or `ssh -i ~/.ssh/id_rsa_github_dnaphas-my-company -T git@github.com`. 
