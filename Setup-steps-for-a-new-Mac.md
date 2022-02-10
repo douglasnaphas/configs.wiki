@@ -14,7 +14,7 @@ On a new Mac, I generally want to do the following.
     1. Makefile Tools
     1. Night Owl color theme
     1. indent-rainbow
-    1. Rainbow Brackets
+    1. ~~Rainbow Brackets~~ Go into Settings, search for "Brackets," and enable bracket pair colorization and bracket guides to activate this now native feature of VS Code.
 
 ## Sign in to sites
 1. Gmail
