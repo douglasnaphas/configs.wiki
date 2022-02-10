@@ -7,7 +7,14 @@ On a new Mac, I generally want to do the following.
 1. Homebrew
 1. iTerm2
 1. tmux (`brew install tmux`)
-1. VS Code
+1. VS Code, with extensions:
+    1. Prettier
+    1. ESLint
+    1. Live Share
+    1. Makefile Tools
+    1. Night Owl color theme
+    1. indent-rainbow
+    1. Rainbow Brackets
 
 ## Sign in to sites
 1. Gmail
