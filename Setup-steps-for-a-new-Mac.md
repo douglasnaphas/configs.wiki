@@ -18,6 +18,10 @@ On a new Mac, I generally want to do the following.
 1. [nvm](https://github.com/nvm-sh/nvm#install--update-script)
 1. pyenv
 
+## Apply VS Code settings
+1. Most importantly, check the box for _Workbench > Editor: Wrap Tabs_.
+1. Set _Editor: Word Wrap_ to _on_.
+
 ## Sign in to sites
 1. Gmail
 1. 1Password
